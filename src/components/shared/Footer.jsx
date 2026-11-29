@@ -4,19 +4,10 @@ import { Button, Divider, Space } from "antd";
 import Image from "next/image";
 import { AllImages, allIcons } from "../../../public/assets/AllImages";
 import Link from "next/link";
-import ComingSoonModal from "../ui/ComingSoonModal";
-import { useState } from "react";
 import Container from "../ui/Container";
+import { APP_STORE_URL, PLAY_STORE_URL } from "@/lib/appLinks";
 
 export default function Footer() {
-  const [isModalOpen, setIsModalOpen] = useState(false);
-
-  const showModal = () => {
-    setIsModalOpen(true);
-  };
-  const handleCancel = () => {
-    setIsModalOpen(false);
-  };
   return (
     // <footer className="w-full bg-white text-black py-16">
     <footer className="py-16 bg-primary-color">
@@ -41,9 +32,9 @@ export default function Footer() {
             </p>
             <div className="flex justify-start items-center gap-2">
               <Button
-                onClick={() => {
-                  showModal();
-                }}
+                href={PLAY_STORE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
                 className=" text-start gap-1 py-8  md:w-[200px] bg-section-color border-none rounded-xl"
               >
                 <Image
@@ -64,9 +55,9 @@ export default function Footer() {
                 </div>
               </Button>
               <Button
-                onClick={() => {
-                  showModal();
-                }}
+                href={APP_STORE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
                 className=" text-start gap-1 py-8  md:w-[200px] bg-section-color border-none rounded-xl"
               >
                 <Image
@@ -132,6 +123,9 @@ export default function Footer() {
         <div className=" lg:px-4 ">
           <div className="border-t border-[#F3F3F3] mt-10"></div>
           <div className="flex flex-col lg:flex-row lg:justify-end lg:items-center gap-5 mt-10">
+            <p className="lg:mr-auto text-zinc-300">
+              © {new Date().getFullYear()} PhotoOP LLC. All rights reserved.
+            </p>
             <Link href="/about-us">
               <p className="text-zinc-300 ">About Us</p>
             </Link>
@@ -144,11 +138,6 @@ export default function Footer() {
           </div>
         </div>
       </Container>
-      <ComingSoonModal
-        isModalOpen={isModalOpen}
-        handleCancel={handleCancel}
-        message={"Our Apps Will Be Available Soon."}
-      />
     </footer>
     // </footer>
   );

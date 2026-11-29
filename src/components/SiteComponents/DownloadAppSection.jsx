@@ -1,20 +1,12 @@
 "use client";
-import React, { useState } from "react";
+import React from "react";
 import Container from "../ui/Container";
 import Image from "next/image";
 import { Button } from "antd";
 import { allIcons, AllImages } from "../../../public/assets/AllImages";
-import ComingSoonModal from "../ui/ComingSoonModal";
+import { APP_STORE_URL, PLAY_STORE_URL } from "@/lib/appLinks";
 
 const DownloadAppSection = () => {
-  const [isModalOpen, setIsModalOpen] = useState(false);
-
-  const showModal = () => {
-    setIsModalOpen(true);
-  };
-  const handleCancel = () => {
-    setIsModalOpen(false);
-  };
   return (
     <section className="py-20  bg-primary-color">
       <Container className="max-w-[1450px]">
@@ -39,19 +31,11 @@ const DownloadAppSection = () => {
               preserving them for you to enjoy forever.
             </p>
 
-            <a href="/apk/photoOp.apk" download={true} target="_blank">
+            <div className="flex justify-center items-center gap-2 mt-10">
               <Button
-                type="primary"
-                className="mt-10 mb-8 px-10 py-7 text-lg md:text-2xl bg-secondary-color border-none text-base-color font-bold rounded-3xl shadow-inner shadow-[#ffffff40]"
-              >
-                Download App
-              </Button>
-            </a>
-            <div className="flex justify-center items-center gap-2">
-              <Button
-                onClick={() => {
-                  showModal();
-                }}
+                href={PLAY_STORE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
                 className=" text-start gap-1 py-8  md:w-[200px] bg-section-color border-none rounded-xl"
               >
                 <Image
@@ -72,9 +56,9 @@ const DownloadAppSection = () => {
                 </div>
               </Button>
               <Button
-                onClick={() => {
-                  showModal();
-                }}
+                href={APP_STORE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
                 className=" text-start gap-1 py-8  md:w-[200px] bg-section-color border-none rounded-xl"
               >
                 <Image
@@ -98,11 +82,6 @@ const DownloadAppSection = () => {
           </div>
         </div>
       </Container>
-      <ComingSoonModal
-        isModalOpen={isModalOpen}
-        handleCancel={handleCancel}
-        message={"Our Apps Will Be Available Soon."}
-      />
     </section>
   );
 };
