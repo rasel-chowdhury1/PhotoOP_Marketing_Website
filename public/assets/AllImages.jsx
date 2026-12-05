@@ -1,4 +1,4 @@
-import logo from "./logo/logo.png";
+import logo from "./logo/PhotoOp_logo.png";
 
 import dualSmartPhone from "./images/dualSmartPhone.png";
 

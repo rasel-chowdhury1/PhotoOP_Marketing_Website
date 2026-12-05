@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Button, Dropdown, ConfigProvider } from "antd";
 import Image from "next/image";
 import { IoLogOut, IoMenu } from "react-icons/io5";
@@ -17,6 +17,43 @@ const Navbar = () => {
   const [searchVisible, setSearchVisible] = useState(false);
   const [mobileMenuVisible, setMobileMenuVisible] = useState(false);
   const [isMobile, setIsMobile] = useState(false);
+  const [activeHash, setActiveHash] = useState("");
+  const ignoreScrollUntil = useRef(0);
+
+  // Track whether the About Us section is in view on the home page
+  useEffect(() => {
+    if (path !== "/") {
+      setActiveHash("");
+      return;
+    }
+
+    const handleScroll = () => {
+      if (Date.now() < ignoreScrollUntil.current) return;
+      const section = document.getElementById("about-us");
+      if (!section) return;
+      const { top, bottom } = section.getBoundingClientRect();
+      const offset = 120; // sticky navbar height + a little buffer
+      setActiveHash(top <= offset && bottom > offset ? "#about-us" : "");
+    };
+
+    if (window.location.hash === "#about-us") {
+      setActiveHash("#about-us");
+      ignoreScrollUntil.current = Date.now() + 1000;
+    }
+
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, [path]);
+
+  const isActive = (link) => {
+    if (link.startsWith("/#")) {
+      return path === "/" && activeHash === link.slice(1);
+    }
+    if (link === "/") {
+      return path === "/" && activeHash === "";
+    }
+    return path === link;
+  };
 
   useEffect(() => {
     const handleResize = () => {
@@ -57,6 +94,10 @@ const Navbar = () => {
 
   const select = (index) => {
     setSelected(index);
+    const link = menu[index]?.link || "";
+    setActiveHash(link.startsWith("/#") ? link.slice(1) : "");
+    // ignore scroll updates while smooth scrolling to the target
+    ignoreScrollUntil.current = Date.now() + 1000;
     setMobileMenuVisible(false);
   };
 
@@ -65,9 +106,13 @@ const Navbar = () => {
       name: "Home",
       link: "/",
     },
+    // {
+    //   name: "About App",
+    //   link: "/about-the-app",
+    // },
     {
-      name: "About App",
-      link: "/about-the-app",
+      name: "About Us",
+      link: "/#about-us",
     },
     {
       name: "Snapper",
@@ -134,13 +179,13 @@ const Navbar = () => {
                 <Link href={item.link} key={index}>
                   <Button
                     className={`px-2 gap-0 cursor-pointer capitalize font-medium text-lg duration-200 hover:scale-105 shadow-none ${
-                      item.link === path
+                      isActive(item.link)
                         ? "text-base-color border-0 rounded-none border-b-2 border-b-secondary-color"
                         : "text-base-color border-none"
                     }`}
                     style={{
                       backgroundColor: "transparent",
-                      color: path === item.link ? "#ffe6b9" : "white",
+                      color: isActive(item.link) ? "#ffe6b9" : "white",
                     }}
                     onClick={() => select(index)}
                   >

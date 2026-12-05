@@ -15,7 +15,7 @@ const HomePage = () => {
       <Navbar />
       <Banner />
       <AboutUs />
-      <AboutApp />
+      {/* <AboutApp /> */}
       <DownloadAppSection />
       <FAQ />
       <ContactUs />

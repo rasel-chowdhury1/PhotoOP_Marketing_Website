@@ -9,7 +9,10 @@ import { LoadingOutlined } from "@ant-design/icons";
 
 export default function AboutUs() {
   return (
-    <section className="relative py-12 sm:py-28 text-base-color overflow-hidden">
+    <section
+      id="about-us"
+      className="relative py-12 sm:py-28 text-base-color overflow-hidden scroll-mt-20"
+    >
       <Container>
         <div className="flex flex-col items-center gap-5 sm:gap-16">
           {/* page name */}
