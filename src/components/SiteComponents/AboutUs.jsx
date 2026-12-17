@@ -14,7 +14,7 @@ export default function AboutUs() {
 
         <div className="flex flex-col gap-16 lg:gap-28">
           <FeatureRow
-            title="About Photo Op"
+            title="About PhotoOp"
             images={[
               {
                 src: aboutImg.about3,
@@ -31,10 +31,9 @@ export default function AboutUs() {
             ]}
           >
             <p>
-              At Photo Op, we believe every moment is worth capturing and
+              At PhotoOp, we believe every moment is worth capturing and
               cherishing. Our platform makes it simple to book passionate
-              Snappers (photographer) on demand, anytime, anywhere, and at an
-              affordable price—whether it's a wedding, birthday, or personal
+              Snappers—whether it's a wedding, birthday, or personal
               milestone. We’re here to ensure your most unforgettable memories
               are beautifully preserved by the right Snapper, with ease and
               convenience.
@@ -62,7 +61,7 @@ export default function AboutUs() {
             <p>
               Our Snappers bring diverse experiences, ensuring every moment is
               beautifully and authentically captured. They bring creativity,
-              precision, and a keen eye for detail to every mini shoot, ensuring
+              precision, and a keen eye for detail to every shoot, ensuring
               you get stunning photos every time.
             </p>
           </FeatureRow>
@@ -85,11 +84,10 @@ export default function AboutUs() {
             ]}
           >
             <p>
-              At Photo Op, we strive to provide a seamless booking experience
+              At PhotoOp, we strive to provide a seamless booking experience
               from start to finish. Our user-friendly platform ensures that
-              finding and booking the right Snapper is effortless. With
-              transparent pricing and a clear, straightforward process, Photo Op
-              puts you in control of your mini photo session.
+              finding and booking the right Snapper is effortless. PhotoOp
+              puts you in control of your photo session.
             </p>
           </FeatureRow>
         </div>

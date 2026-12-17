@@ -17,8 +17,8 @@ export default function AboutUs() {
         PhotoOp, capturing your special moments and enjoying a memorable
         mini-photo shoot has never been more easy.
       </p>
-      <p className="mt-8">Thank you for choosing Photo Op!</p>
-      <p className="mt-1 font-semibold text-base-color">The Photo Op Team</p>
+      <p className="mt-8">Thank you for choosing PhotoOp!</p>
+      <p className="mt-1 font-semibold text-base-color">The PhotoOp Team</p>
     </TextPage>
   );
 }

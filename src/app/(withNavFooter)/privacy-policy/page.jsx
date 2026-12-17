@@ -10,7 +10,7 @@ export default function PrivacyPolicy() {
   return (
     <TextPage
       title="Privacy Policy"
-      intro="This Privacy Policy outlines how Photo Op (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) collects, uses, and shares your information when you use our website and services."
+      intro="This Privacy Policy outlines how PhotoOp (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) collects, uses, and shares your information when you use our website and services."
     >
       <div className="flex flex-col gap-10">
             <div className="sm:pl-6">
@@ -20,7 +20,7 @@ export default function PrivacyPolicy() {
                 </li>
               </ul>
               <p>
-                When you use the Photo Op platform, we may collect the following
+                When you use the PhotoOp platform, we may collect the following
                 types of information.
               </p>
             </div>
@@ -112,7 +112,7 @@ export default function PrivacyPolicy() {
                 </p>
                 <p>
                   To provide and enhance the functionality and user experience
-                  of Photo Op.
+                  of PhotoOp.
                 </p>
                 <p>
                   To communicate with you about your account, bookings, and
@@ -157,7 +157,7 @@ export default function PrivacyPolicy() {
                 9. Children's Privacy:
               </h2>
               <p>
-                Photo Op is not intended for use by children under the age of
+                PhotoOp is not intended for use by children under the age of
                 13. We do not knowingly collect personal data from children.
               </p>
             </div>

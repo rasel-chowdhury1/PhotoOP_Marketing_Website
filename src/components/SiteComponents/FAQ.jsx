@@ -16,7 +16,7 @@ const FAQ = () => {
     {
       title: "How does it work? ",
       content:
-        "Browse available Snappers, view portfolios, and choose the best fit for your needs. After booking, your Snapper will capture the event, and you'll receive your photos via the app.",
+        "Browse Snappers, explore portfolios, and book your preferred photographer. After your session, receive your photos through the app or an external gallery link.",
     },
     {
       title: "What types of events can I book?",
@@ -37,12 +37,14 @@ const FAQ = () => {
     },
     {
       title: " What is required to become a Snapper?",
-      content: "A Smartphone with at least a 12 megapixels camera.",
+      content: `Must be at least 18 years old.
+Individuals aged 16–17 may join with parent or legal guardian consent.
+All Snappers must successfully pass a background check.`,
     },
-    {
-      title: "What’s the age requirement to be a Snapper?",
-      content: "You must be at least 18.",
-    },
+    // {
+    //   title: "What’s the age requirement to be a Snapper?",
+    //   content: "You must be at least 18.",
+    // },
   ];
 
   const tabs = [

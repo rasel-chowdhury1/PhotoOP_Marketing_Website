@@ -4,6 +4,7 @@ import { Button, Divider, Space } from "antd";
 import Image from "next/image";
 import { AllImages, allIcons } from "../../../public/assets/AllImages";
 import Link from "next/link";
+import { FaFacebook, FaTiktok } from "react-icons/fa6";
 import Container from "../ui/Container";
 import { APP_STORE_URL, PLAY_STORE_URL } from "@/lib/appLinks";
 
@@ -23,12 +24,7 @@ export default function Footer() {
               className="w-[150px] md:w-[150px] lg:w-[180px]"
             />
             <p className="text-base-color mt-4 text-base lg:text-lg mb-12">
-              Welcome to Photo OP, your premier mini photoshoot booking app. We
-              connect you with talented Snappers for any occasion, from weddings
-              to corporate events. Our easy-to-use platform ensures a seamless
-              booking experience tailored to your specific needs. With Photo OP,
-              capturing your special moments has never been easier or more
-              convenient. Trust us to help you create lasting memories.
+              Welcome to PhotoOp, your premier photography booking app. We connect you with talented Snappers for any occasion, from personal photoshoots to weddings and corporate events. Our easy-to-use platform offers a seamless booking experience tailored to your needs. With PhotoOp, capturing special moments and creating lasting memories has never been easier.
             </p>
             <div className="flex justify-start items-center gap-2">
               <Button
@@ -94,7 +90,7 @@ export default function Footer() {
                 Follow us on
               </p>
               <div className="flex gap-4 mb-4">
-                <div className="p-2 ml-12 rounded-full bg-[#121212]">
+                <div className="p-2 rounded-full bg-[#121212]">
                   <Link
                     href="https://www.instagram.com/photo.optm?igsh=MTVyanRzd29hMm5zZw%3D%3D&utm_source=qr"
                     target="_blank"
@@ -102,12 +98,41 @@ export default function Footer() {
                   >
                     <Image
                       src={allIcons.insta}
-                      alt="play_store"
+                      alt="Instagram"
                       width={0}
                       height={0}
                       sizes="100vw"
                       className="h-[24px] w-[24px]"
                     />
+                  </Link>
+                </div>
+                <div className="p-2 rounded-full bg-[#121212]">
+                  <Link
+                    href="https://www.tiktok.com/@photo_op_rps"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="TikTok"
+                  >
+                    {/* Cyan and red offset layers recreate the TikTok brand logo */}
+                    <span className="relative block h-[24px] w-[24px]">
+                      <FaTiktok className="absolute inset-0 h-[24px] w-[24px] -translate-x-px -translate-y-px text-[#25F4EE]" />
+                      <FaTiktok className="absolute inset-0 h-[24px] w-[24px] translate-x-px translate-y-px text-[#FE2C55]" />
+                      <FaTiktok className="absolute inset-0 h-[24px] w-[24px] text-white" />
+                    </span>
+                  </Link>
+                </div>
+                <div className="p-2 rounded-full bg-[#121212]">
+                  <Link
+                    href="https://www.facebook.com/share/1KqdCMYD7Y/?mibextid=wwXIfr"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Facebook"
+                  >
+                    {/* White layer fills the cut-out "f" of the icon */}
+                    <span className="relative block h-[24px] w-[24px]">
+                      <span className="absolute inset-[2px] rounded-full bg-white" />
+                      <FaFacebook className="absolute inset-0 h-[24px] w-[24px] text-[#1877F2]" />
+                    </span>
                   </Link>
                 </div>
               </div>

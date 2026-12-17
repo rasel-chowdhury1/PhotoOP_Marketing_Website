@@ -103,7 +103,7 @@ const Navbar = () => {
             <Link href="/" className="justify-self-start">
               <Image
                 src={AllImages.logo}
-                alt="Photo Op home"
+                alt="PhotoOp home"
                 sizes="90px"
                 className="w-[90px] h-[60px]"
               />

@@ -41,7 +41,7 @@ agenda.define("send emails", async (job, done) => {
         const result = await sendRegistrationEmail(
           unsentEmailData.email,
           unsentEmailData.name,
-          "Welcome to Photo Op!",
+          "Welcome to PhotoOp!",
           "Thank you for registering as a Snapper."
         );
         console.log(result);

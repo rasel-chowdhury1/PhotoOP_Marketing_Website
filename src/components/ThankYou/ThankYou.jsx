@@ -9,7 +9,7 @@ const ThankYou = () => {
     <section className="flex min-h-[75vh] items-center py-16 text-base-color">
       <Container className="flex flex-col items-center text-center">
         <Image
-          alt="Photo Op"
+          alt="PhotoOp"
           src={AllImages.logo}
           sizes="200px"
           className="h-auto w-[200px]"

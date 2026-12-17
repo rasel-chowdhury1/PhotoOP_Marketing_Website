@@ -12,7 +12,7 @@ const DownloadAppSection = () => {
           <div className="lg:order-last">
             <Image
               src={AllImages.dualSmartPhone}
-              alt="Photo Op app showing a Snapper profile and a list of portfolios"
+              alt="PhotoOp app showing a Snapper profile and a list of portfolios"
               sizes="(min-width: 1024px) 620px, 90vw"
               className="mx-auto h-auto w-full max-w-[620px]"
             />

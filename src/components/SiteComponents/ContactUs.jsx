@@ -44,7 +44,7 @@ const ContactUs = () => {
               <span className="text-secondary-color">Contact</span> Us
             </h2>
             <p className="body-text max-w-[45ch]">
-              If you face any issues while using the Photo Op app or have any
+              If you face any issues while using the PhotoOp app or have any
               questions, feel free to contact us.
             </p>
             <a

@@ -5,9 +5,9 @@ import FeatureRow from "../ui/FeatureRow";
 import { aboutImg } from "../../../public/assets/AllImages";
 
 const requirements = [
-  "Must be at least 18 years old",
-  "Must clear a background check",
-  "Must have a smartphone with a 12-megapixel camera or higher",
+  "Must be at least 18 years old.",
+  "Individuals aged 16–17 may join with parent or legal guardian consent.",
+  "All Snappers must successfully pass a background check.",
 ];
 
 const SnapperTab = () => {

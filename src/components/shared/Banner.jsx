@@ -50,7 +50,7 @@ export default function Banner() {
         <div className="flex flex-col items-center px-4">
           <Image
             src={AllImages.logo}
-            alt="Photo Op"
+            alt="PhotoOp"
             priority
             sizes="(min-width: 1024px) 600px, (min-width: 768px) 520px, (min-width: 640px) 440px, 320px"
             className="w-[320px] max-w-full sm:w-[440px] md:w-[520px] lg:w-[600px] h-auto max-h-[60vh] object-contain"

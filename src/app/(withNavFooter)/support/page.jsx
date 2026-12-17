@@ -9,7 +9,7 @@ export default function Support() {
   return (
     <TextPage
       title="Support"
-      intro="If you face any issues while using the Photo Op app or have any questions, feel free to contact us."
+      intro="If you face any issues while using the PhotoOp app or have any questions, feel free to contact us."
     >
       <ul className="flex list-disc flex-col gap-2 pl-5 marker:text-secondary-color">
         <li>App usage issues</li>

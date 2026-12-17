@@ -31,7 +31,7 @@ export default function DeleteAccount() {
   return (
     <TextPage
       title="Steps to Delete Your Account"
-      intro="Follow these steps to permanently delete your account from the Photo Op app."
+      intro="Follow these steps to permanently delete your account from the PhotoOp app."
     >
       <ol className="flex flex-col gap-14">
         {steps.map((step) => (

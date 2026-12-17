@@ -9,8 +9,8 @@ export const metadata = {
 export default function TermsOfUse() {
   return (
     <TextPage
-      title="Agreement between User and Photo Op LLC"
-      intro="Welcome to Photo Op. By accessing or using the Photo Op website (the “Site”) and mobile application (the “App”), operated by Photo Op LLC (“Photo Op”), you agree to be bound by these terms and conditions (the “Terms”). Please read them carefully, and retain a copy for future reference. Photo Op provides a platform that connects users with photographers (“Snappers”) for photography services."
+      title="Agreement between User and PhotoOp LLC"
+      intro="Welcome to PhotoOp. By accessing or using the PhotoOp website (the “Site”) and mobile application (the “App”), operated by PhotoOp LLC (“PhotoOp”), you agree to be bound by these terms and conditions (the “Terms”). Please read them carefully, and retain a copy for future reference. PhotoOp provides a platform that connects users with photographers (“Snappers”) for photography services."
     >
             <div className="flex flex-col gap-10">
               {/* Privacy Policy */}
@@ -19,7 +19,7 @@ export default function TermsOfUse() {
                   1. Privacy Policy
                 </h2>
                 <p>
-                  Your use of Photo Op is governed by our Privacy Policy, which
+                  Your use of PhotoOp is governed by our Privacy Policy, which
                   details our data collection and usage practices. By using the
                   Site or App, you consent to these practices.
                 </p>
@@ -30,7 +30,7 @@ export default function TermsOfUse() {
                   2. Electronic Communications
                 </h2>
                 <p>
-                  When you visit Photo Op or communicate with us electronically
+                  When you visit PhotoOp or communicate with us electronically
                   (e.g., via email), you consent to receive communications from
                   us electronically. You agree that all agreements, notices,
                   disclosures, and other communications provided electronically
@@ -56,13 +56,13 @@ export default function TermsOfUse() {
                   entity.
                   <br />
                   <br />
-                  <span className="font-semibold text-base-color">Account Access:</span> Photo Op
+                  <span className="font-semibold text-base-color">Account Access:</span> PhotoOp
                   LLC is not liable for unauthorized access to your account due
                   to theft or unauthorized use of your login credentials.
                   <br />
                   <br />
                   <span className="font-semibold text-base-color">Right to Refuse Service:</span>
-                  Photo Op LLC reserves the right to terminate or refuse
+                  PhotoOp LLC reserves the right to terminate or refuse
                   service, suspend accounts, or remove content at its sole
                   discretion.
                 </p>
@@ -74,9 +74,9 @@ export default function TermsOfUse() {
                   4. Children Under Thirteen
                 </h2>
                 <p>
-                  Photo Op LLC does not knowingly collect personal information
+                  PhotoOp LLC does not knowingly collect personal information
                   from individuals under the age of thirteen. If you are under
-                  18, you may use Photo Op only with the involvement of a parent
+                  18, you may use PhotoOp only with the involvement of a parent
                   or guardian
                 </p>
               </div>
@@ -113,9 +113,9 @@ export default function TermsOfUse() {
                 </h2>
 
                 <p>
-                  Photo Op may contain links to third-party websites or services
+                  PhotoOp may contain links to third-party websites or services
                   (“Linked Sites”). These Linked Sites are provided for your
-                  convenience only, and Photo Op LLC does not endorse or control
+                  convenience only, and PhotoOp LLC does not endorse or control
                   them. We are not responsible for the content or practices of
                   any Linked Sites.
                 </p>
@@ -129,7 +129,7 @@ export default function TermsOfUse() {
                 <p>
                   <span className="font-semibold text-base-color"> License to Use: </span> You
                   are granted a non-exclusive, non-transferable, revocable
-                  license to access and use Photo Op strictly in accordance with
+                  license to access and use PhotoOp strictly in accordance with
                   these Terms. <br />
                   <br />
                   <span className="font-semibold text-base-color">Prohibited Use: </span>
@@ -139,7 +139,7 @@ export default function TermsOfUse() {
                   <br />
                   <span className="font-semibold text-base-color">Intellectual Property: </span>
                   All content on the Site, including text, graphics, logos,
-                  images, and software, is the property of Photo Op LLC or its
+                  images, and software, is the property of PhotoOp LLC or its
                   suppliers and is protected by intellectual property laws. You
                   may not copy, modify, distribute, or exploit any content
                   without our prior written consent.
@@ -164,7 +164,7 @@ export default function TermsOfUse() {
                   9. Indemnification
                 </h2>
                 <p>
-                  You agree to indemnify, defend, and hold harmless Photo Op LLC
+                  You agree to indemnify, defend, and hold harmless PhotoOp LLC
                   and its affiliates, officers, directors, employees, and agents
                   from any claims, liabilities, losses, or expenses arising from
                   your use of the Site, violation of these Terms, or
@@ -201,7 +201,7 @@ export default function TermsOfUse() {
                   11. Limitation of Liability
                 </h2>
                 <p>
-                  To the fullest extent permitted by law, Photo Op LLC disclaims
+                  To the fullest extent permitted by law, PhotoOp LLC disclaims
                   all warranties, express or implied, regarding the information,
                   services, and products available on the Site. We are not
                   liable for any inaccuracies, errors, or omissions.
@@ -213,7 +213,7 @@ export default function TermsOfUse() {
                   12. Termination of Access
                 </h2>
                 <p>
-                  Photo Op LLC reserves the right to terminate your access to
+                  PhotoOp LLC reserves the right to terminate your access to
                   the Site or App, at its sole discretion, without notice, if
                   you violate these Terms.
                 </p>
@@ -224,7 +224,7 @@ export default function TermsOfUse() {
                   13. Modifications to Terms
                 </h2>
                 <p>
-                  Photo Op LLC reserves the right to modify these Terms at any
+                  PhotoOp LLC reserves the right to modify these Terms at any
                   time. The most recent version will be posted on the Site, and
                   your continued use of the Site constitutes acceptance of any
                   changes. We recommend reviewing the Terms periodically.
@@ -240,13 +240,13 @@ export default function TermsOfUse() {
                   <span className="font-semibold text-base-color">
                     No Guarantee of Service:{" "}
                   </span>
-                  Photo Op LLC makes no representations or warranties about the
+                  PhotoOp LLC makes no representations or warranties about the
                   availability, reliability, or quality of services provided by
                   Snappers or the Site itself. You agree that your use of the
                   Site and services is at your own risk. <br />
                   <br />
                   <span className="font-semibold text-base-color">Limitation on Damages: </span>
-                  To the maximum extent permitted by law, Photo Op LLC, its
+                  To the maximum extent permitted by law, PhotoOp LLC, its
                   affiliates, employees, or agents will not be liable for any
                   direct, indirect, punitive, incidental, special, or
                   consequential damages arising out of or in any way connected
@@ -257,14 +257,14 @@ export default function TermsOfUse() {
                   <span className="font-semibold text-base-color">
                     No Liability for Third-Party Actions:{" "}
                   </span>
-                  Photo Op LLC disclaims all liability for the actions,
+                  PhotoOp LLC disclaims all liability for the actions,
                   omissions, and conduct of any Snappers, third-party users,
                   advertisers, or sponsors in connection with or related to your
                   use of the Site or services.
                   <br />
                   <br />
                   <span className="font-semibold text-base-color">Force Majeure: </span>
-                  Photo Op LLC shall not be held responsible for delays or
+                  PhotoOp LLC shall not be held responsible for delays or
                   failures in performance caused by circumstances beyond its
                   reasonable control.
                 </p>
@@ -276,10 +276,10 @@ export default function TermsOfUse() {
                   15. Data Protection
                 </h2>
                 <p>
-                  <span className="font-semibold text-base-color">Data Security: </span>Photo Op
+                  <span className="font-semibold text-base-color">Data Security: </span>PhotoOp
                   LLC takes reasonable measures to protect the security of your
                   personal information. However, you acknowledge that no system
-                  is entirely secure, and Photo Op LLC cannot guarantee the
+                  is entirely secure, and PhotoOp LLC cannot guarantee the
                   absolute security of your data.
                   <br />
                   <br />
@@ -296,7 +296,7 @@ export default function TermsOfUse() {
                   <span className="font-semibold text-base-color">User Rights: </span> You have
                   the right to access, correct, or request deletion of your
                   personal data. If you wish to exercise these rights, please
-                  contact us at [contact@photoop.com]. Photo Op LLC will comply
+                  contact us at [contact@photoop.com]. PhotoOp LLC will comply
                   with all relevant data protection laws, including the CCPA and
                   GDPR where applicable.
                   <br />
@@ -304,7 +304,7 @@ export default function TermsOfUse() {
                   <span className="font-semibold text-base-color">
                     Data Sharing with Third Parties:{" "}
                   </span>{" "}
-                  Photo Op LLC may share your personal information with Snappers
+                  PhotoOp LLC may share your personal information with Snappers
                   or third-party service providers as necessary to facilitate
                   the services offered on the Site. We do not sell your personal
                   data to third parties without your explicit consent.
@@ -326,10 +326,10 @@ export default function TermsOfUse() {
                   Contact Us:
                 </h2>
                 <p>
-                  Photo Op LLC welcomes your questions or comments regarding the
+                  PhotoOp LLC welcomes your questions or comments regarding the
                   Terms:
                   <br />
-                  Photo Op LLC
+                  PhotoOp LLC
                   <br />
                   Contact@photooprps.com
                 </p>

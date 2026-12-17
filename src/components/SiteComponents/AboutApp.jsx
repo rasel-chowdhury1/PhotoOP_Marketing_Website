@@ -184,14 +184,14 @@ const AboutApp = () => {
               </div>
 
               <p className="md:text-xl w-full md:w-[80%] lg:w-[70%] text-center">
-                Welcome to Photo Op! Booking a photographer has never been
+                Welcome to PhotoOp! Booking a photographer has never been
                 easier. Whether it’s a wedding, birthday, corporate event, or
                 portrait session, we’ve got you covered. Simply select your date
                 and time, browse our list of talented Snappers and view their
                 portfolios, then confirm your details in just a few clicks.
                 Managing your appointments is easy too — reschedule or cancel
                 whenever you need. Plus, secure payment options ensure a
-                worry-free experience. Join us at Photo Op and capture life’s
+                worry-free experience. Join us at PhotoOp and capture life’s
                 special moments with ease and professionalism!
               </p>
             </section>
@@ -239,14 +239,14 @@ const AboutApp = () => {
               </div>
 
               <p className="md:text-xl w-full md:w-[80%] lg:w-[70%] text-center">
-                Welcome to Photo Op! Booking a Snapper session has never been
+                Welcome to PhotoOp! Booking a Snapper session has never been
                 easier. Whether it’s a wedding, birthday, corporate event, or
                 portrait session, we’ve got you covered. Simply select your date
                 and time, browse our list of talented Snappers and view their
                 portfolios, then confirm your details in just a few clicks.
                 Managing your appointments is instant too — reschedule or cancel
                 whenever you need. Plus, secure payment options ensure a
-                worry-free experience. Join us at Photo Op and capture life’s
+                worry-free experience. Join us at PhotoOp and capture life’s
                 special moments with ease and confidence!
               </p>
             </section>
@@ -294,13 +294,13 @@ const AboutApp = () => {
               </div>
 
               <p className="md:text-xl w-full md:w-[80%] lg:w-[70%] text-center">
-                Welcome to Photo Op's Book Management feature! Effortlessly stay
+                Welcome to PhotoOp's Book Management feature! Effortlessly stay
                 on top of all your bookings in one place. View your upcoming,
                 pending, and completed appointments at a glance. Need to make
                 changes? You can easily reschedule or cancel your sessions with
                 just a few clicks. Keep track of your booking history and ensure
                 you’re always prepared for your next photography session. At
-                Photo Op, we’re here to make managing your appointments as
+                PhotoOp, we’re here to make managing your appointments as
                 smooth as booking them. Stay organized and enjoy a seamless
                 experience with our intuitive Book Management system!
               </p>
@@ -349,7 +349,7 @@ const AboutApp = () => {
               </div>
 
               <p className="md:text-xl w-full md:w-[80%] lg:w-[70%] text-center">
-                Welcome to Photo Op's Payment feature! We've made secure and
+                Welcome to PhotoOp's Payment feature! We've made secure and
                 hassle-free payments a top priority. Once your booking is
                 confirmed, you can easily complete the payment process through
                 our trusted and secure platform. Track your payment history and
