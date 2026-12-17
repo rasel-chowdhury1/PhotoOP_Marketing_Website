@@ -1,5 +1,5 @@
 /* eslint-disable react/no-unescaped-entities */
-import Container from "@/components/ui/Container";
+import TextPage from "@/components/ui/TextPage";
 import React from "react";
 
 export const metadata = {
@@ -8,22 +8,14 @@ export const metadata = {
 
 export default function PrivacyPolicy() {
   return (
-    <div>
-      <Container>
-        <div className="px-3 md:px-5 lg:px-8 xl:px-0 my-14 md:my-20">
-          <p className="text-sm text-center sm:text-start sm:text-3xl font-semibold text-base-color">
-            Privacy Policy
-          </p>
-          <div className="border-t border-secondary-color my-5"></div>
-          <div className="flex flex-col gap-6 text-lg text-justify text-base-color">
-            <p className="text-sm sm:text-lg">
-              This Privacy Policy outlines how Photo Op ("we", "us", or "our")
-              collects, uses, and shares your information when you use our
-              website and services.
-            </p>
-            <div className="px-10 text-sm sm:text-lg">
+    <TextPage
+      title="Privacy Policy"
+      intro="This Privacy Policy outlines how Photo Op (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) collects, uses, and shares your information when you use our website and services."
+    >
+      <div className="flex flex-col gap-10">
+            <div className="sm:pl-6">
               <ul>
-                <li className="list-disc font-bold text-secondary-color marker:text-secondary-color">
+                <li className="font-semibold text-base-color">
                   Information We Collect:{" "}
                 </li>
               </ul>
@@ -33,13 +25,13 @@ export default function PrivacyPolicy() {
               </p>
             </div>
 
-            <div className="text-sm sm:text-lg">
-              <p className="font-bold text-secondary-color ">
+            <div>
+              <h2>
                 1. Welfare Policy:
-              </p>
-              <div className="px-10 text-sm sm:text-lg mt-5">
+              </h2>
+              <div className="mt-5 sm:pl-6">
                 <ul>
-                  <li className="list-disc font-bold text-secondary-color marker:text-secondary-color">
+                  <li className="font-semibold text-base-color">
                     Safety:{" "}
                   </li>
                 </ul>
@@ -51,10 +43,9 @@ export default function PrivacyPolicy() {
                   reason code, and the session will be automatically terminated.
                 </p>
               </div>
-              <br />
-              <div className="px-10 text-sm sm:text-lg">
+              <div className="mt-6 sm:pl-6">
                 <ul>
-                  <li className="list-disc font-bold text-secondary-color marker:text-secondary-color">
+                  <li className="font-semibold text-base-color">
                     Attire Policy:{" "}
                   </li>
                 </ul>
@@ -66,10 +57,10 @@ export default function PrivacyPolicy() {
                 </p>
               </div>
             </div>
-            <div className="text-sm sm:text-lg">
-              <p className="font-bold text-secondary-color">
+            <div>
+              <h2>
                 2. Profile Information:
-              </p>
+              </h2>
               <p>
                 We collect information you provide when you create or edit your
                 profile, including your name, email address, and contact
@@ -77,10 +68,10 @@ export default function PrivacyPolicy() {
               </p>
             </div>
 
-            <div className="text-sm sm:text-lg">
-              <p className="font-bold text-secondary-color">
+            <div>
+              <h2>
                 3. Booking Information:
-              </p>
+              </h2>
               <p>
                 When you book a session, we collect details such as the date,
                 time, location, and type of photography session. This includes
@@ -88,10 +79,10 @@ export default function PrivacyPolicy() {
               </p>
             </div>
 
-            <div className="text-sm sm:text-lg">
-              <p className="font-bold text-secondary-color">
+            <div>
+              <h2>
                 4. Payment Information:
-              </p>
+              </h2>
               <p>
                 If you choose to make a booking or purchase additional services,
                 we collect payment information through our third-party
@@ -99,10 +90,10 @@ export default function PrivacyPolicy() {
               </p>
             </div>
 
-            <div className="text-sm sm:text-lg">
-              <p className="font-bold text-secondary-color">
+            <div>
+              <h2>
                 5. Usage Information:
-              </p>
+              </h2>
               <p>
                 We collect data on how you interact with the platform, including
                 your browsing activity, booking preferences, and use of
@@ -110,11 +101,11 @@ export default function PrivacyPolicy() {
               </p>
             </div>
 
-            <div className="text-sm sm:text-lg">
-              <p className="font-bold text-secondary-color">
+            <div>
+              <h2>
                 6. How We Use Your Information:
-              </p>
-              <div className="flex flex-col gap-px sm:gap-1">
+              </h2>
+              <div className="flex flex-col gap-2">
                 <p>
                   We may use the information we collect for the following
                   purposes:
@@ -139,10 +130,10 @@ export default function PrivacyPolicy() {
               </div>
             </div>
 
-            <div className="text-sm sm:text-lg">
-              <p className="font-bold text-secondary-color">
+            <div>
+              <h2>
                 7. Data Security:
-              </p>
+              </h2>
               <p>
                 We implement reasonable measures to safeguard your information
                 from unauthorized access or misuse. However, no method of
@@ -150,10 +141,10 @@ export default function PrivacyPolicy() {
               </p>
             </div>
 
-            <div className="text-sm sm:text-lg">
-              <p className="font-bold text-secondary-color">
+            <div>
+              <h2>
                 8. Data Retention:
-              </p>
+              </h2>
               <p>
                 We retain your data for as long as necessary to provide our
                 services, or as required by law, depending on the nature of the
@@ -161,18 +152,16 @@ export default function PrivacyPolicy() {
               </p>
             </div>
 
-            <div className="text-sm sm:text-lg">
-              <p className="font-bold text-secondary-color">
+            <div>
+              <h2>
                 9. Children's Privacy:
-              </p>
+              </h2>
               <p>
                 Photo Op is not intended for use by children under the age of
                 13. We do not knowingly collect personal data from children.
               </p>
             </div>
-          </div>
-        </div>
-      </Container>
-    </div>
+      </div>
+    </TextPage>
   );
 }

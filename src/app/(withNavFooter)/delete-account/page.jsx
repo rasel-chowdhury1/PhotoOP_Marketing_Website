@@ -1,4 +1,4 @@
-import Container from "@/components/ui/Container";
+import TextPage from "@/components/ui/TextPage";
 import React from "react";
 
 export const metadata = {
@@ -29,41 +29,29 @@ const steps = [
 
 export default function DeleteAccount() {
   return (
-    <div>
-      <Container>
-        <div className="px-3 md:px-5 lg:px-8 xl:px-0 my-14 md:my-20">
-          <p className="text-sm text-center sm:text-start sm:text-3xl font-semibold text-base-color">
-            Steps to Delete Your Account
-          </p>
-          <div className="border-t border-secondary-color my-5"></div>
-          <p className="text-sm sm:text-lg text-justify text-base-color mb-10">
-            Follow these steps to permanently delete your account from the{" "}
-            <strong>Photo Op</strong> app.
-          </p>
-
-          <div className="flex flex-col gap-12">
-            {steps.map((step) => (
-              <div
-                key={step.title}
-                className="flex flex-col items-center text-center gap-4"
-              >
-                <p className="font-bold text-secondary-color text-base sm:text-xl">
-                  {step.title}
-                </p>
-                <p className="text-sm sm:text-lg text-base-color max-w-2xl">
-                  {step.description}
-                </p>
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={step.img}
-                  alt={step.alt}
-                  className="max-w-[320px] max-h-[400px] w-full h-auto object-contain border border-zinc-700 rounded-lg p-1 bg-white"
-                />
-              </div>
-            ))}
-          </div>
-        </div>
-      </Container>
-    </div>
+    <TextPage
+      title="Steps to Delete Your Account"
+      intro="Follow these steps to permanently delete your account from the Photo Op app."
+    >
+      <ol className="flex flex-col gap-14">
+        {steps.map((step) => (
+          <li
+            key={step.title}
+            className="grid grid-cols-1 items-center gap-6 sm:grid-cols-2 sm:gap-12"
+          >
+            <div>
+              <h2>{step.title}</h2>
+              <p>{step.description}</p>
+            </div>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={step.img}
+              alt={step.alt}
+              className="mx-auto max-h-[440px] w-full max-w-[320px] rounded-xl bg-white object-contain p-1"
+            />
+          </li>
+        ))}
+      </ol>
+    </TextPage>
   );
 }

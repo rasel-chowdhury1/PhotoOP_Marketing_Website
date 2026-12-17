@@ -7,4 +7,62 @@ html {
 }
 body {
   background-color: #101010;
+  color: #fafafa;
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer base {
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid #fafafa;
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  .section {
+    @apply py-16 sm:py-20 lg:py-28;
+  }
+  .section-title {
+    @apply text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tight text-base-color;
+  }
+  .sub-title {
+    @apply text-2xl lg:text-3xl font-semibold tracking-tight text-base-color;
+  }
+  .body-text {
+    @apply text-base sm:text-lg leading-relaxed text-muted-color;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-secondary-color px-6 py-3 text-base font-semibold text-base-color transition-colors duration-200 hover:bg-[#b90e1c];
+  }
+  .btn-light {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-base-color px-6 py-3 text-base font-semibold text-primary-color transition-colors duration-200 hover:bg-[#dedede];
+  }
+  /* Long-form text pages: privacy, terms, support... */
+  .legal h2 {
+    @apply mb-3 text-xl sm:text-2xl font-semibold tracking-tight text-base-color;
+  }
+  .legal a {
+    @apply text-base-color underline decoration-secondary-color underline-offset-4;
+  }
+}
+
+/* Keep browser autofill on the dark theme */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+  -webkit-text-fill-color: #fafafa;
+  box-shadow: 0 0 0 1000px #1a1a1a inset;
+  caret-color: #fafafa;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }

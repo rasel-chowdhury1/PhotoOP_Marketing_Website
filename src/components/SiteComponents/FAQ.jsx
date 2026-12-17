@@ -1,14 +1,11 @@
 "use client";
-import React, { useRef, useState } from "react";
+import React, { useState } from "react";
 import Container from "../ui/Container";
-import { motion } from "framer-motion";
-import { useInView } from "framer-motion";
 import Accordion from "../ui/Accordion";
+import { cn } from "@/lib/utils";
 
 const FAQ = () => {
   const [activeButton, setActiveButton] = useState("general");
-  const ref = useRef(null);
-  const isInView = useInView(ref);
 
   const generalData = [
     {
@@ -48,84 +45,52 @@ const FAQ = () => {
     },
   ];
 
+  const tabs = [
+    { id: "general", label: "General", data: generalData },
+    { id: "aboutSnappers", label: "About Snappers", data: aboutSnappersData },
+  ];
+  const activeTab = tabs.find((tab) => tab.id === activeButton);
+
   return (
-    <motion.section
-      ref={ref}
-      initial={{ opacity: 0 }}
-      animate={isInView && { opacity: 1 }}
-      transition={{ duration: 0.1 }}
-      className="py-10 overflow-hidden my-10 lg:my-20"
-    >
+    <section className="section">
       <Container>
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
-          <div>
-            <h3 className=" text-4xl sm:text-5xl font-semibold mb-10 text-secondary-color">
-              Frequently{" "}
-              <span className="text-base-color">Asked Questions</span>
-            </h3>
-            <div className="flex flex-col gap-2">
-              <div
-                className="flex items-center gap-2"
-                onClick={() => setActiveButton("general")}
-              >
-                {activeButton === "general" ? (
-                  <div className="h-1 w-10 rounded-full bg-secondary-color"></div>
-                ) : (
-                  <div className="h-1 w-10 rounded-full bg-transparent"></div>
-                )}
-                <h3
-                  className={`cursor-pointer text-xl text-base-color ${
-                    activeButton === "general" && "font-bold"
-                  }`}
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-16">
+          <div className="lg:col-span-5">
+            <h2 className="section-title mb-8">
+              <span className="text-secondary-color">Frequently</span> Asked
+              Questions
+            </h2>
+            <div className="flex gap-6 border-b border-line-color lg:flex-col lg:items-start lg:gap-1 lg:border-b-0">
+              {tabs.map((tab) => (
+                <button
+                  key={tab.id}
+                  type="button"
+                  aria-pressed={activeButton === tab.id}
+                  onClick={() => setActiveButton(tab.id)}
+                  className={cn(
+                    "-mb-px border-b-2 py-3 text-lg transition-colors duration-200 lg:mb-0 lg:border-b-0 lg:border-l-2 lg:py-2 lg:pl-4",
+                    activeButton === tab.id
+                      ? "border-secondary-color font-semibold text-base-color"
+                      : "border-transparent text-muted-color hover:text-base-color"
+                  )}
                 >
-                  General
-                </h3>
-              </div>
-              <div
-                className="flex items-center gap-2"
-                onClick={() => setActiveButton("aboutSnappers")}
-              >
-                {activeButton === "aboutSnappers" ? (
-                  <div className="h-1 w-10 rounded-full bg-secondary-color"></div>
-                ) : (
-                  <div className="h-1 w-10 rounded-full bg-transparent"></div>
-                )}
-                <h3
-                  className={`cursor-pointer text-xl text-base-color ${
-                    activeButton === "aboutSnappers" && "font-bold"
-                  }`}
-                >
-                  About Snappers
-                </h3>
-              </div>
+                  {tab.label}
+                </button>
+              ))}
             </div>
           </div>
-          <div>
-            {activeButton === "general" ? (
-              <div>
-                {generalData.map((item, index) => (
-                  <Accordion
-                    key={index}
-                    title={item.title}
-                    content={item.content}
-                  />
-                ))}
-              </div>
-            ) : activeButton === "aboutSnappers" ? (
-              <div>
-                {aboutSnappersData.map((item, index) => (
-                  <Accordion
-                    key={index}
-                    title={item.title}
-                    content={item.content}
-                  />
-                ))}
-              </div>
-            ) : null}
+          <div className="lg:col-span-7 lg:border-t lg:border-line-color">
+            {activeTab.data.map((item) => (
+              <Accordion
+                key={item.title}
+                title={item.title}
+                content={item.content}
+              />
+            ))}
           </div>
         </div>
       </Container>
-    </motion.section>
+    </section>
   );
 };
 

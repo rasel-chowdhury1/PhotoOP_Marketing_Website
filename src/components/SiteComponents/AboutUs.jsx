@@ -1,181 +1,99 @@
 /* eslint-disable react/no-unescaped-entities */
-import Image from "next/image";
-import React, { Suspense } from "react";
+import React from "react";
 import { aboutImg } from "../../../public/assets/AllImages";
-import SectionHeader from "../ui/SectionHeader";
 import Container from "../ui/Container";
-import { Spin } from "antd";
-import { LoadingOutlined } from "@ant-design/icons";
+import FeatureRow from "../ui/FeatureRow";
 
 export default function AboutUs() {
   return (
-    <section
-      id="about-us"
-      className="relative py-12 sm:py-28 text-base-color overflow-hidden scroll-mt-20"
-    >
+    <section id="about-us" className="section text-base-color scroll-mt-12">
       <Container>
-        <div className="flex flex-col items-center gap-5 sm:gap-16">
-          {/* page name */}
-          <h3 className="text-center text-3xl sm:text-4xl lg:text-5xl font-semibold  text-base-color">
-            <span className="text-secondary-color">About</span> Us
-          </h3>
+        <h2 className="section-title mb-10 lg:mb-16">
+          <span className="text-secondary-color">About</span> Us
+        </h2>
 
-          {/* 1st page section  */}
-          <div className="grid grid-cols-1 lg:grid-cols-2 justify-items-center items-center gap-10 mt-16">
-            <div className="grid grid-cols-2 gap-1 sm:gap-2 w-full">
-              {/* <Suspense>
-                <video autoPlay muted loop className="col-span-2 rounded-xl">
-                  <source src="/assets/video/video1.mp4" type="video/mp4" />
-                  Your browser does not support the video tag.
-                </video>
-              </Suspense> */}
+        <div className="flex flex-col gap-16 lg:gap-28">
+          <FeatureRow
+            title="About Photo Op"
+            images={[
+              {
+                src: aboutImg.about3,
+                alt: "Snapper photographing a smiling woman by the sea",
+              },
+              {
+                src: aboutImg.about2,
+                alt: "Snapper photographing a woman beside a river in the city",
+              },
+              {
+                src: aboutImg.about1,
+                alt: "Snapper taking a photo indoors with a phone",
+              },
+            ]}
+          >
+            <p>
+              At Photo Op, we believe every moment is worth capturing and
+              cherishing. Our platform makes it simple to book passionate
+              Snappers (photographer) on demand, anytime, anywhere, and at an
+              affordable price—whether it's a wedding, birthday, or personal
+              milestone. We’re here to ensure your most unforgettable memories
+              are beautifully preserved by the right Snapper, with ease and
+              convenience.
+            </p>
+          </FeatureRow>
 
-              <Image
-                alt="about_us"
-                src={aboutImg.about1}
-                width={0}
-                height={0}
-                sizes="100vw"
-                className="w-full max-h-[300px] col-span-2  rounded-xl"
-              />
+          <FeatureRow
+            reverse
+            title="Meet our Snappers"
+            images={[
+              {
+                src: aboutImg.profesonal1,
+                alt: "Phone camera framing a portrait in a cafe",
+              },
+              {
+                src: aboutImg.profesional2,
+                alt: "Phone on a gimbal filming a city street",
+              },
+              {
+                src: aboutImg.profesional3,
+                alt: "Two phones capturing a sunset over a valley",
+              },
+            ]}
+          >
+            <p>
+              Our Snappers bring diverse experiences, ensuring every moment is
+              beautifully and authentically captured. They bring creativity,
+              precision, and a keen eye for detail to every mini shoot, ensuring
+              you get stunning photos every time.
+            </p>
+          </FeatureRow>
 
-              <Image
-                alt="about_us"
-                src={aboutImg.about2}
-                width={0}
-                height={0}
-                sizes="100vw"
-                className="w-full max-h-[250px] rounded-xl"
-              />
-              <Image
-                alt="about_us"
-                src={aboutImg.about3}
-                width={0}
-                height={0}
-                sizes="100vw"
-                className="w-full max-h-[250px] rounded-xl"
-              />
-            </div>
-            <div className="w-full flex flex-col justify-center items-center text-center">
-              <h2 className="text-3xl sm:text-3xl text-base-color font-semibold mb-8 lg:text-4xl">
-                About Photo Op
-              </h2>
-              <p className="w-full sm:w-[80%] lg:w-[80%] xl:w-[80%] text-lg sm:text-xl">
-                At Photo Op, we believe every moment is worth capturing and
-                cherishing. Our platform makes it simple to book passionate
-                Snappers (photographer) on demand, anytime, anywhere, and at an
-                affordable price—whether it's a wedding, birthday, or personal
-                milestone. We’re here to ensure your most unforgettable memories
-                are beautifully preserved by the right Snapper, with ease and
-                convenience.
-              </p>
-            </div>
-          </div>
-          {/* 2nd page section  */}
-          <div className="grid grid-cols-1 lg:grid-cols-2 justify-items-center items-center gap-10 mt-5">
-            <div className="grid grid-cols-2 gap-1 sm:gap-2 w-full order-first lg:order-last">
-              {/* <Suspense>
-                <video autoPlay muted loop className="col-span-2 rounded-xl">
-                  <source src="/assets/video/video1.mp4" type="video/mp4" />
-                  Your browser does not support the video tag.
-                </video>
-              </Suspense> */}
-
-              <Image
-                alt="about_us"
-                src={aboutImg.profesional3}
-                width={0}
-                height={0}
-                sizes="100vw"
-                className="w-full max-h-[300px] col-span-2  rounded-xl"
-              />
-
-              <Image
-                alt="about_us"
-                src={aboutImg.profesional2}
-                width={0}
-                height={0}
-                sizes="100vw"
-                className="w-full max-h-[250px] rounded-xl"
-              />
-              <Image
-                alt="about_us"
-                src={aboutImg.profesonal1}
-                width={0}
-                height={0}
-                sizes="100vw"
-                className="w-full max-h-[250px] rounded-xl"
-              />
-            </div>
-            <div className="w-full flex flex-col justify-center items-center text-center">
-              <h2 className="text-3xl sm:text-3xl text-base-color font-semibold mb-8 lg:text-4xl ">
-                Meet our Snappers
-              </h2>
-              <p className="w-full sm:w-[80%] lg:w-[80%] xl:w-[80%] text-lg sm:text-xl">
-                Our Snappers bring diverse experiences, ensuring every moment is
-                beautifully and authentically captured. They bring creativity,
-                precision, and a keen eye for detail to every mini shoot,
-                ensuring you get stunning photos every time.
-              </p>
-            </div>
-          </div>
-          {/* 3rd page section */}
-          <div className="grid grid-cols-1 lg:grid-cols-2 justify-items-center items-center gap-10  mt-5">
-            <div className="grid grid-cols-2 gap-1 sm:gap-2 w-full">
-              {/* <Suspense>
-                <video autoPlay muted loop className="col-span-2 rounded-xl">
-                  <source src="/assets/video/video1.mp4" type="video/mp4" />
-                  Your browser does not support the video tag.
-                </video>
-              </Suspense> */}
-
-              <Image
-                alt="about_us"
-                src={aboutImg.experience2}
-                width={0}
-                height={0}
-                sizes="100vw"
-                className="w-full max-h-[300px] col-span-2  rounded-xl"
-              />
-
-              <Image
-                alt="about_us"
-                src={aboutImg.experience1}
-                width={0}
-                height={0}
-                sizes="100vw"
-                className="w-full max-h-[250px] rounded-xl"
-              />
-              <Image
-                alt="about_us"
-                src={aboutImg.experience3}
-                width={0}
-                height={0}
-                sizes="100vw"
-                className="w-full max-h-[250px] rounded-xl"
-              />
-            </div>
-            <div className="w-full flex flex-col justify-center items-center text-center">
-              <h2 className="text-3xl sm:text-3xl text-base-color font-semibold mb-8 lg:text-4xl">
-                A Seamless Experience
-              </h2>
-              <p className="w-full sm:w-[80%] lg:w-[80%] xl:w-[80%] text-lg sm:text-xl">
-                At Photo Op, we strive to provide a seamless booking experience
-                from start to finish. Our user-friendly platform ensures that
-                finding and booking the right Snapper is effortless. With
-                transparent pricing and a clear, straightforward process, Photo
-                Op puts you in control of your mini photo session.
-              </p>
-            </div>
-          </div>
+          <FeatureRow
+            title="A Seamless Experience"
+            images={[
+              {
+                src: aboutImg.experience2,
+                alt: "Woman photographing a tree-lined path in autumn",
+              },
+              {
+                src: aboutImg.experience1,
+                alt: "Woman taking a photo at a marina",
+              },
+              {
+                src: aboutImg.experience3,
+                alt: "Guest photographing the stage at an event",
+              },
+            ]}
+          >
+            <p>
+              At Photo Op, we strive to provide a seamless booking experience
+              from start to finish. Our user-friendly platform ensures that
+              finding and booking the right Snapper is effortless. With
+              transparent pricing and a clear, straightforward process, Photo Op
+              puts you in control of your mini photo session.
+            </p>
+          </FeatureRow>
         </div>
       </Container>
-      {/* <div
-        style={{
-          boxShadow: " 0px 0px 200px 50px #dd112288",
-        }}
-        className="hidden lg:block absolute left-[-15%] sm:left-[-10%] md:left-[-15%] xl:left-[-10%] lg:top-[20%] w-[8%] h-[20vh]"
-      ></div> */}
     </section>
   );
 }

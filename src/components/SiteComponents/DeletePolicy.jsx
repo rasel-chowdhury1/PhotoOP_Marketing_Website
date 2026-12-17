@@ -23,9 +23,9 @@ const DeleteAccountSteps = () => {
   ];
 
   return (
-    <div className="max-w-6xl mx-auto p-8 bg-gray-900">
+    <div className="max-w-6xl mx-auto p-8 py-16">
       {/* Main Header */}
-      <h1 className="text-4xl font-bold text-center text-white mb-10">How to Delete Your Account</h1>
+      <h1 className="section-title text-center mb-10">How to Delete Your Account</h1>
 
       {/* Steps Display */}
       {steps.map((step, index) => (
@@ -40,7 +40,7 @@ const DeleteAccountSteps = () => {
           <div className="w-full md:w-1/2 flex justify-center md:justify-center p-4">
             <Card
               hoverable
-              className="bg-gray-800 border-none shadow-xl transition-transform transform hover:scale-105"
+              className="bg-surface-color border-none shadow-xl transition-transform transform hover:scale-105"
               style={{ width: 280, borderRadius: 16 }}
             >
               <Image
@@ -57,8 +57,8 @@ const DeleteAccountSteps = () => {
           {/* Text Section */}
           <div className="w-full md:w-1/2 flex justify-center md:justify-center p-6 text-center">
             <div className="md:max-w-md">
-              <h2 className="text-3xl font-semibold text-white mb-6">{step.title}</h2>
-              <p className="text-lg text-gray-300 leading-relaxed whitespace-pre-line">{step.content}</p>
+              <h2 className="sub-title mb-4">{step.title}</h2>
+              <p className="text-lg text-muted-color leading-relaxed whitespace-pre-line">{step.content}</p>
             </div>
           </div>
         </div>

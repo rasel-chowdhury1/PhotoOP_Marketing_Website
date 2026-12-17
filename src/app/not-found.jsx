@@ -6,10 +6,10 @@ const NotFoundPage = () => {
   return (
     <div className="flex justify-center items-center flex-col text-center min-h-screen m-auto text-base-color bg-primary-color">
       <Container>
-        <div className="text-secondary-color text-6xl md:text-7xl lg:text-9xl font-extrabold mb-10">
+        <div className="text-secondary-color text-6xl md:text-7xl lg:text-9xl font-semibold tracking-tight mb-8">
           404
         </div>
-        <h3 className="text-xl md:text-2xl lg:text-3xl mb-5 font-bold">
+        <h3 className="text-xl md:text-2xl lg:text-3xl mb-4 font-semibold">
           <span className="text-secondary-color">OOPS!</span> NOTHING WAS FOUND
         </h3>
         <p className="text-base lg:text-xl ">
