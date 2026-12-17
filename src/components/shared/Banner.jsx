@@ -52,8 +52,8 @@ export default function Banner() {
             src={AllImages.logo}
             alt="Photo Op"
             priority
-            sizes="300px"
-            className="w-[180px] sm:w-[220px] md:w-[260px] lg:w-[300px] h-auto max-h-[40vh] object-contain"
+            sizes="(min-width: 1024px) 600px, (min-width: 768px) 520px, (min-width: 640px) 440px, 320px"
+            className="w-[320px] max-w-full sm:w-[440px] md:w-[520px] lg:w-[600px] h-auto max-h-[60vh] object-contain"
           />
           <h1 className="mt-4 text-lg sm:text-xl md:text-2xl lg:text-3xl font-semibold tracking-tight">
             Ready. Pose. Snap.
